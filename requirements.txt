@@ -1,0 +1,8 @@
+numpy
+tifffile
+scipy
+scikit-image
+Pillow
+XlsxWriter
+
+matplotlib

@@ -1,0 +1,83 @@
+SG ANALYSER TOMADI V10 | XULAB
+
+NEW IN V10
+- Start: double-click DESKTOP_SHORTCUT.bat once; then use the "SG Analyser Tomadi" icon on the desktop.
+- File names: ISO date + technique + time + unique code, e.g. Tomadi_Prism_2026-12-07_HeatShock_143512_a1b2c3.pzfx
+- Stress induction: "Other..." adds your own technique name; it stays in the list.
+- Conditions: read from folder/file names, typos corrected. Orange 'Conditions' button = some names need a choice
+  (unknown, Glu/Asp ambiguous, folder and file disagree); Run waits until then.
+- 'Several folders...' opens one folder per amino acid at once (nothing is copied or merged).
+- 'Outputs...' (next to Run): tick the files to write, save configurations. Same results whatever you tick.
+- '⚙ Display...': choose what is shown under the images and which views are offered.
+- Analysis > Calibration assistant...: mark real granules in random zones (condition hidden); it proposes
+  prominence + min. raw intensity, checked control vs treated. Nothing changes until 'Apply'. See docs/CALIBRATION.md.
+- Images without a cell mask: Tomadi offers to segment them with Cellpose (optional, INSTALL_CELLPOSE.bat once,
+  about 2 GB with the model). Masks are written next to the images as _cp_masks.tif. Check the outlines. docs/CELLPOSE.md
+- The desktop icon opens the new interface (PySide6). Classic interface: START.bat. Same results in both.
+- Cell masks: button "Detect cells (Cellpose)..." at the top (needs Cellpose: INSTALL_CELLPOSE.bat).
+- Hover any control: a ring fills, then an explanation appears (Help > Hover help: 3 s, 1.5 s or off).
+
+QUICK START (Windows)
+1. Extract over V6.1 or V8, keep .venv, launch START.bat. Connect Fiji if needed.
+2. Open dataset (only trusted lab Cellpose NPY files). Verify the file report.
+3. Click Experiment... (or Experiment > Experiment Manager). Enter one stable ID
+   per independent biological experiment, e.g. EXP_001. Same ID for all AA and
+   Control from the same experiment, even across separate runs. Name, passage
+   and acquisition date are optional. Use a new ID only for a genuinely new experiment.
+   Settings are saved in tomadi_experiment.json in the dataset directory.
+4. Check the auto-detected Well / photo in the image information line.
+   Ctrl 2.3 means Well 2, Photo 3. The first number is NOT a biological replicate.
+   An optional per-image Experiment override (saved with Save metadata) takes
+   precedence over the shared Experiment ID. Clear old incorrect overrides.
+5. Keep Matched / Nonparametric / Control only by default for your protocol.
+   Plot dots: Cells / images, Wells, or Experiments. This changes presentation,
+   not inference. Confirm independence only when distinct experiments truly are
+   independent. Passage numbers alone are not evidence of independence.
+6. Calibrate on positive and negative controls, then Run batch analysis.
+   Per-condition Excel includes the reference 29 calculations plus image,
+   well and experiment summaries. Global Comparison contains plots and tests.
+   Fiji, threshold, Watershed and Progressive split algorithms are unchanged.
+   EXPERIMENTAL (Area tab, off by default): "Half-max area" adds
+   Half_max_EXPERIMENTAL.xlsx and one control image per image. It changes no
+   other result. Not validated yet: see docs/HALF_MAX_DEFINITION.md.
+7. To combine new experiments later: Experiment > Merge previous experiments.
+   Select Experiment_data_*.json from Technical_data of each V7 to V10 analysis.
+   Add files from another folder when prompted. Select destination and confirm
+   whether distinct experiment IDs really are independent. Identical runs,
+   duplicate image identities or source hashes, inconsistent date/passage and
+   mismatched analysis settings/stress methods are rejected. No image reprocessing.
+   Source archives remain unchanged; merged output is a new dated comparison
+   workbook, plots and Prism data files. Select original V7 to V10 archives for future merges.
+   Old V6 workbooks are not importable as V7 to V10 archives; re-export from images.
+
+STATISTICS
+Pool eligible cells within each well; then average eligible well means with
+ equal weight per well for each experiment/condition. Missing areas are blank,
+ not zero. Matched analysis uses complete experiment IDs across all conditions
+ per endpoint. Minimum 3 eligible experiments and explicit independence confirmation.
+ Matched nonparametric: Friedman (3+ groups), paired Wilcoxon + Holm.
+ Matched parametric: repeated-measures ANOVA, paired t-tests + Holm.
+ Independent nonparametric: Kruskal-Wallis, Mann-Whitney + Holm.
+ Independent parametric: one-way ANOVA, Welch t-tests + Holm.
+ Post-hoc family = selected control contrasts or all pairs, per endpoint.
+ These are not Dunn/Dunnett tests. Use Prism to choose alternatives if needed.
+ At fewer than three experiments, missing hierarchy, duplicate identities, or
+ input failures: no inferential stars. Plots remain descriptive. Confirm test
+ assumptions with your supervisor. Prism .pzfx contains editable data tables,
+ not native prebuilt graphs. Matched rows are aligned by experiment ID;
+ missing measurements stay blank. Excel Prism import offers the same aligned data.
+
+PRISM (V10)
+Open Prism/Tomadi_Prism_<run>.pzfx in Prism 8.0.1. Read the Info sheet first.
+ For each endpoint (Mean SG/cell, Mean SG area, SG-positive cells): 'graph' table(s),
+ one per figure panel, Control first; select one, New Graph > Column > Scatter dot
+ plot (mean with SEM). Significance vs Control is in the column titles, so it is
+ printed under the X axis. Stars only when the experiment-level test was valid;
+ otherwise no star and the reason is in the Info sheet. 'summary' tables: n, mean,
+ SD, SEM, median, quartiles, wells, experiments, difference vs Control, 95% CI, p.
+ Use the Y range given in the Info sheet on every panel of an endpoint.
+
+TEST LIMITS
+Local engine batch and synthetic merge tested in Linux. Native Fiji integration
+ and Windows/GraphPad 8.0.1 compatibility remain to be checked on the lab PC.
+ Watershed and progressive split areas are estimates, not ground truth.

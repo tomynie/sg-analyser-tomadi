@@ -1,0 +1,46 @@
+SG ANALYSER TOMADI V10 | XULAB | COMMENT INSTALLER (Windows)
+===========================================================
+
+Ce qu'il faut : un PC Windows 10 ou 11, Internet pendant l'installation, environ 3 Go libres.
+
+1. INSTALLER PYTHON (une seule fois par PC)
+   - Va sur https://www.python.org/downloads/ et installe Python 3.11.
+   - IMPORTANT : sur le premier ecran, coche "Add python.exe to PATH".
+   (Si Python 3.10, 3.11 ou 3.12 est deja installe, passe a l'etape 2.)
+
+2. DEZIPPER TOMADI
+   - Clic droit sur le zip > "Extraire tout...", dans un dossier a toi
+     (par exemple Documents\Tomadi). Pas directement dans Telechargements.
+
+3. LE MODELE "TRAINING HADI V1" (si on te l'a donne a part)
+   - Copie le fichier cp4_20261207_172719 (1,2 Go, sans extension) dans le dossier "models"
+     du dossier Tomadi. Si le zip le contenait deja, il n'y a rien a faire.
+
+4. DOUBLE-CLIQUER SUR INSTALLER.bat
+   - Il installe tout dans le dossier Tomadi (rien ailleurs sur le PC) : l'analyse, l'interface,
+     Cellpose (reponds O a la question, environ 1 Go) et l'icone du Bureau.
+   - Duree : 5 a 15 minutes selon Internet. A la fin : "Installation terminee".
+   - Si Windows affiche "Windows a protege votre ordinateur" : "Informations complementaires" > "Executer quand meme".
+
+5. LANCER
+   - Double-clique sur l'icone "SG Analyser Tomadi" du Bureau.
+   - La premiere segmentation telecharge le modele Cellpose par defaut (environ 1 Go, une fois) ;
+     "Training HADI V1" n'a besoin de rien telecharger.
+
+UTILISATION, DANS L'ORDRE DES BOUTONS EN HAUT
+   (1) Microscope (.lif)  : depose le fichier Leica ; un dossier par condition est cree a cote.
+   (2) Cells              : segmentation des cellules (choisis Training HADI V1), verification, corrections.
+   (3) Granules           : reglages et comptage des granules, tous les resultats.
+   (4) Full automatic     : tout d'un coup (on peut y deposer directement le .lif), une seule intervention au depart.
+
+A SAVOIR
+   - Sans carte graphique, Cellpose prend environ 10 minutes par image : lance les gros lots le soir.
+   - Le moteur "Fiji native" (comparaison avec Fiji Find Maxima) demande Fiji installe sur le PC :
+     https://fiji.sc ; puis, dans Tomadi, "Connect Fiji installation". Les autres moteurs n'en ont pas besoin.
+   - Plus de details : V10_QUICK_START.txt et docs\CELLS_AND_AUTOMATIC.md.
+   - Probleme : fais une capture de la fenetre d'erreur (ou du fichier Tomadi_launch_error.txt) et envoie-la.
+
+POUR LA PERSONNE QUI DONNE TOMADI
+   - Double-clique sur MAKE_PACKAGE.bat : il cree dist\SG_Analyser_Tomadi_V10_<date>_<version>.zip
+     (le code de la derniere version enregistree, sans ton environnement ni tes resultats).
+     Reponds "o" pour y mettre aussi le modele HADI (zip d'environ 1,2 Go), sinon donne le fichier a part.

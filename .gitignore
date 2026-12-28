@@ -1,0 +1,41 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Analysis outputs (never versioned; regenerate from the code)
+SG_V*_*/
+SG_V7_Merged_*/
+SG_V8_Merged_*/
+SG_V10_Merged_*/
+Fiji_Audit_*/
+test_v7_*/
+baseline/runs/
+
+# Per-dataset working files written by the GUI next to the images
+EXAMPLE/tomhadi_manual_edits.json
+EXAMPLE/tomadi_experiment.json
+EXAMPLE/conditions.csv
+
+# OS noise
+Thumbs.db
+desktop.ini
+
+# Start-up error report of the desktop launcher (Tomadi.pyw)
+Tomadi_launch_error.txt
+
+# Packages to give Tomadi (MAKE_PACKAGE.bat) and the Training HADI V1 weights (1.2 GB): never versioned
+dist/
+models/
+
+# Lab data: never published (images, masks, reference exports, the lab Prism file, per-cell values)
+EXAMPLE/
+baseline/
+templates/*.pzfx
+tests/data/
+*.lif
+*.tif
+*.tiff
+*_seg.npy
+*.pzfx
+*.xlsx

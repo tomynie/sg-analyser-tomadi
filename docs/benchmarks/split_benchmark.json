@@ -1,0 +1,782 @@
+{
+ "psf 0.7 / oracle": {
+  "extra": {
+   "missed": 0,
+   "false_or_duplicate": 0,
+   "granules": 540
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.1925925925925926,
+    "median_ratio": 1.437391304347826,
+    "within_25pct": 0.25,
+    "bright_over_dim": 1.2879999999999998,
+    "small_ratio": 1.8230769230769233,
+    "large_ratio": 1.3726163234172386,
+    "in_clusters_ratio": 1.1538461538461537,
+    "measured_in_clusters": 0.01580135440180587,
+    "cell_total_ratio": 1.4613095238095237,
+    "cells_fully_measured": 0.03125
+   },
+   "Watershed": {
+    "measured": 1.0,
+    "median_ratio": 1.4782608695652173,
+    "within_25pct": 0.18333333333333332,
+    "bright_over_dim": 1.7717409875277637,
+    "small_ratio": 1.8230769230769233,
+    "large_ratio": 1.3768115942028984,
+    "in_clusters_ratio": 1.510204081632653,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.404735420308279,
+    "cells_fully_measured": 1.0
+   },
+   "Progressive": {
+    "measured": 0.44074074074074077,
+    "median_ratio": 1.4907995985279359,
+    "within_25pct": 0.23949579831932774,
+    "bright_over_dim": 1.4476190476190476,
+    "small_ratio": 2.0,
+    "large_ratio": 1.360655737704918,
+    "in_clusters_ratio": 1.5333333333333334,
+    "measured_in_clusters": 0.3182844243792325,
+    "cell_total_ratio": 1.5506921302230197,
+    "cells_fully_measured": 0.15625
+   },
+   "Progressive V2": {
+    "measured": 1.0,
+    "median_ratio": 0.9508196721311475,
+    "within_25pct": 0.6166666666666667,
+    "bright_over_dim": 1.2817337461300309,
+    "small_ratio": 1.0,
+    "large_ratio": 0.9710144927536232,
+    "in_clusters_ratio": 0.9230769230769231,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.8956604048347168,
+    "cells_fully_measured": 1.0
+   },
+   "Progressive hierarchical": {
+    "measured": 0.4759259259259259,
+    "median_ratio": 1.489795918367347,
+    "within_25pct": 0.245136186770428,
+    "bright_over_dim": 1.4427118644067796,
+    "small_ratio": 2.0,
+    "large_ratio": 1.3645383951682484,
+    "in_clusters_ratio": 1.5241998438719748,
+    "measured_in_clusters": 0.3611738148984199,
+    "cell_total_ratio": 1.5506921302230197,
+    "cells_fully_measured": 0.15625
+   },
+   "Half-max": {
+    "measured": 1.0,
+    "median_ratio": 0.9459459459459459,
+    "within_25pct": 0.6462962962962963,
+    "bright_over_dim": 1.2337164750957854,
+    "small_ratio": 1.0,
+    "large_ratio": 0.9420289855072463,
+    "in_clusters_ratio": 0.9180327868852459,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.8853497536945814,
+    "cells_fully_measured": 1.0
+   },
+   "Gaussian fit": {
+    "measured": 1.0,
+    "median_ratio": 1.4730562059612706,
+    "within_25pct": 0.13148148148148148,
+    "bright_over_dim": 1.0213734231929013,
+    "small_ratio": 1.285517156550426,
+    "large_ratio": 1.5319949579362986,
+    "in_clusters_ratio": 1.474636724384563,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.489425110113978,
+    "cells_fully_measured": 1.0
+   }
+  }
+ },
+ "psf 0.7 / fiji": {
+  "extra": {
+   "missed": 176,
+   "false_or_duplicate": 10,
+   "granules": 540
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.4697802197802198,
+    "median_ratio": 1.8,
+    "within_25pct": 0.15204678362573099,
+    "bright_over_dim": 1.9795911713885175,
+    "small_ratio": 2.7333333333333334,
+    "large_ratio": 1.463768115942029,
+    "in_clusters_ratio": 2.5918367346938775,
+    "measured_in_clusters": 0.2808988764044944,
+    "cell_total_ratio": 1.4613095238095237,
+    "cells_fully_measured": 0.03125
+   },
+   "Watershed": {
+    "measured": 1.0,
+    "median_ratio": 1.7777777777777777,
+    "within_25pct": 0.1346153846153846,
+    "bright_over_dim": 1.6663685152057246,
+    "small_ratio": 2.2,
+    "large_ratio": 1.459954233409611,
+    "in_clusters_ratio": 2.0,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.553191489361702,
+    "cells_fully_measured": 0.046875
+   },
+   "Progressive": {
+    "measured": 0.967032967032967,
+    "median_ratio": 1.791891891891892,
+    "within_25pct": 0.1278409090909091,
+    "bright_over_dim": 1.6508960573476703,
+    "small_ratio": 2.230769230769231,
+    "large_ratio": 1.463768115942029,
+    "in_clusters_ratio": 2.0,
+    "measured_in_clusters": 0.9550561797752809,
+    "cell_total_ratio": 1.553191489361702,
+    "cells_fully_measured": 0.046875
+   },
+   "Progressive V2": {
+    "measured": 1.0,
+    "median_ratio": 1.0,
+    "within_25pct": 0.7472527472527473,
+    "bright_over_dim": 1.1395348837209303,
+    "small_ratio": 1.0,
+    "large_ratio": 0.9795918367346939,
+    "in_clusters_ratio": 1.0,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.9285714285714286,
+    "cells_fully_measured": 0.046875
+   },
+   "Progressive hierarchical": {
+    "measured": 1.0,
+    "median_ratio": 1.7698412698412698,
+    "within_25pct": 0.12912087912087913,
+    "bright_over_dim": 1.648128651993642,
+    "small_ratio": 2.2,
+    "large_ratio": 1.459954233409611,
+    "in_clusters_ratio": 2.0,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.553191489361702,
+    "cells_fully_measured": 0.046875
+   },
+   "Half-max": {
+    "measured": 1.0,
+    "median_ratio": 1.0,
+    "within_25pct": 0.7417582417582418,
+    "bright_over_dim": 1.0615384615384615,
+    "small_ratio": 1.0,
+    "large_ratio": 0.9743961352657005,
+    "in_clusters_ratio": 1.0,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.9880952380952381,
+    "cells_fully_measured": 0.046875
+   },
+   "Gaussian fit": {
+    "measured": 1.0,
+    "median_ratio": 1.5419567249436814,
+    "within_25pct": 0.11813186813186813,
+    "bright_over_dim": 1.0544202814580987,
+    "small_ratio": 1.388801208539662,
+    "large_ratio": 1.5727590483605924,
+    "in_clusters_ratio": 1.642451781796354,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.4771623592425427,
+    "cells_fully_measured": 0.046875
+   }
+  }
+ },
+ "psf 0.7 / oracle / Gaussian fit with PSF overestimated by 30%": {
+  "measured": 1.0,
+  "median_ratio": 1.3163987423077805,
+  "within_25pct": 0.2759259259259259,
+  "bright_over_dim": 1.0241968792787703,
+  "small_ratio": 0.8134405004709999,
+  "large_ratio": 1.4623279457991187,
+  "in_clusters_ratio": 1.32135265244995,
+  "measured_in_clusters": 1.0,
+  "cell_total_ratio": 1.352359725502977,
+  "cells_fully_measured": 1.0
+ },
+ "psf 1.0 / oracle": {
+  "extra": {
+   "missed": 0,
+   "false_or_duplicate": 0,
+   "granules": 534
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.1797752808988764,
+    "median_ratio": 1.6666666666666667,
+    "within_25pct": 0.09375,
+    "bright_over_dim": 1.2032459425717852,
+    "small_ratio": 2.5,
+    "large_ratio": 1.5217391304347827,
+    "in_clusters_ratio": 1.2142857142857144,
+    "measured_in_clusters": 0.00904977375565611,
+    "cell_total_ratio": 1.5961538461538463,
+    "cells_fully_measured": 0.015625
+   },
+   "Watershed": {
+    "measured": 1.0,
+    "median_ratio": 1.6203346203346203,
+    "within_25pct": 0.11235955056179775,
+    "bright_over_dim": 1.8594074844074846,
+    "small_ratio": 2.0,
+    "large_ratio": 1.5164251207729469,
+    "in_clusters_ratio": 1.6,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.5856419508788266,
+    "cells_fully_measured": 1.0
+   },
+   "Progressive": {
+    "measured": 0.38764044943820225,
+    "median_ratio": 1.6666666666666667,
+    "within_25pct": 0.12560386473429952,
+    "bright_over_dim": 1.4032738095238095,
+    "small_ratio": 2.5555555555555554,
+    "large_ratio": 1.5231646471846045,
+    "in_clusters_ratio": 1.6376811594202898,
+    "measured_in_clusters": 0.26018099547511314,
+    "cell_total_ratio": 1.5961538461538463,
+    "cells_fully_measured": 0.109375
+   },
+   "Progressive V2": {
+    "measured": 1.0,
+    "median_ratio": 0.8820289855072464,
+    "within_25pct": 0.5936329588014981,
+    "bright_over_dim": 1.2814498933901919,
+    "small_ratio": 1.0,
+    "large_ratio": 0.8773720014321518,
+    "in_clusters_ratio": 0.8733790999237223,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.827422221510576,
+    "cells_fully_measured": 1.0
+   },
+   "Progressive hierarchical": {
+    "measured": 0.45880149812734083,
+    "median_ratio": 1.6666666666666667,
+    "within_25pct": 0.12244897959183673,
+    "bright_over_dim": 1.402540834845735,
+    "small_ratio": 2.5,
+    "large_ratio": 1.5231646471846045,
+    "in_clusters_ratio": 1.631578947368421,
+    "measured_in_clusters": 0.34615384615384615,
+    "cell_total_ratio": 1.6100769230769232,
+    "cells_fully_measured": 0.125
+   },
+   "Half-max": {
+    "measured": 0.9943820224719101,
+    "median_ratio": 0.8888888888888888,
+    "within_25pct": 0.6045197740112994,
+    "bright_over_dim": 1.2520833333333334,
+    "small_ratio": 1.0,
+    "large_ratio": 0.8688524590163934,
+    "in_clusters_ratio": 0.8695652173913043,
+    "measured_in_clusters": 0.9932126696832579,
+    "cell_total_ratio": 0.8563829787234043,
+    "cells_fully_measured": 0.953125
+   },
+   "Gaussian fit": {
+    "measured": 1.0,
+    "median_ratio": 1.4197099345012982,
+    "within_25pct": 0.1760299625468165,
+    "bright_over_dim": 0.9957210771857097,
+    "small_ratio": 1.2234111962574858,
+    "large_ratio": 1.4827092410006515,
+    "in_clusters_ratio": 1.4147542493429737,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.4395823257936713,
+    "cells_fully_measured": 1.0
+   }
+  }
+ },
+ "psf 1.0 / fiji": {
+  "extra": {
+   "missed": 168,
+   "false_or_duplicate": 3,
+   "granules": 534
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.48633879781420764,
+    "median_ratio": 2.011111111111111,
+    "within_25pct": 0.05056179775280899,
+    "bright_over_dim": 1.7981420155333199,
+    "small_ratio": 3.8,
+    "large_ratio": 1.672800267648043,
+    "in_clusters_ratio": 3.304444444444444,
+    "measured_in_clusters": 0.31386861313868614,
+    "cell_total_ratio": 1.5961538461538463,
+    "cells_fully_measured": 0.015625
+   },
+   "Watershed": {
+    "measured": 1.0,
+    "median_ratio": 1.949163449163449,
+    "within_25pct": 0.06557377049180328,
+    "bright_over_dim": 1.682105517579033,
+    "small_ratio": 3.2,
+    "large_ratio": 1.6273836765827614,
+    "in_clusters_ratio": 2.1898326898326896,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.5961538461538463,
+    "cells_fully_measured": 0.078125
+   },
+   "Progressive": {
+    "measured": 0.9590163934426229,
+    "median_ratio": 1.972972972972973,
+    "within_25pct": 0.05982905982905983,
+    "bright_over_dim": 1.7289518900343641,
+    "small_ratio": 3.2,
+    "large_ratio": 1.6321160042964555,
+    "in_clusters_ratio": 2.2413793103448274,
+    "measured_in_clusters": 0.9452554744525548,
+    "cell_total_ratio": 1.5961538461538463,
+    "cells_fully_measured": 0.078125
+   },
+   "Progressive V2": {
+    "measured": 1.0,
+    "median_ratio": 0.927536231884058,
+    "within_25pct": 0.7595628415300546,
+    "bright_over_dim": 1.1776206491348922,
+    "small_ratio": 1.1111111111111112,
+    "large_ratio": 0.8852459016393442,
+    "in_clusters_ratio": 0.9555555555555556,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.8598726114649682,
+    "cells_fully_measured": 0.078125
+   },
+   "Progressive hierarchical": {
+    "measured": 1.0,
+    "median_ratio": 1.9523809523809523,
+    "within_25pct": 0.06557377049180328,
+    "bright_over_dim": 1.682105517579033,
+    "small_ratio": 3.2,
+    "large_ratio": 1.6273836765827614,
+    "in_clusters_ratio": 2.1607912260086173,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.5961538461538463,
+    "cells_fully_measured": 0.078125
+   },
+   "Half-max": {
+    "measured": 1.0,
+    "median_ratio": 0.9753753753753753,
+    "within_25pct": 0.7540983606557377,
+    "bright_over_dim": 1.125,
+    "small_ratio": 1.358974358974359,
+    "large_ratio": 0.8840579710144928,
+    "in_clusters_ratio": 1.0,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.9044585987261147,
+    "cells_fully_measured": 0.078125
+   },
+   "Gaussian fit": {
+    "measured": 1.0,
+    "median_ratio": 1.4923615599652036,
+    "within_25pct": 0.1092896174863388,
+    "bright_over_dim": 1.0388577887545263,
+    "small_ratio": 1.3815501420522986,
+    "large_ratio": 1.5038992751588545,
+    "in_clusters_ratio": 1.5730349805413368,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.4049763556106034,
+    "cells_fully_measured": 0.078125
+   }
+  }
+ },
+ "psf 1.0 / oracle / Gaussian fit with PSF overestimated by 30%": {
+  "measured": 1.0,
+  "median_ratio": 1.1072334891908664,
+  "within_25pct": 0.40262172284644193,
+  "bright_over_dim": 0.9418071565007442,
+  "small_ratio": 0.19816207578318057,
+  "large_ratio": 1.3366420687176386,
+  "in_clusters_ratio": 1.0838036461470937,
+  "measured_in_clusters": 1.0,
+  "cell_total_ratio": 1.1949389409680444,
+  "cells_fully_measured": 1.0
+ },
+ "psf 1.5 / oracle": {
+  "extra": {
+   "missed": 0,
+   "false_or_duplicate": 0,
+   "granules": 565
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.15575221238938053,
+    "median_ratio": 2.0,
+    "within_25pct": 0.10227272727272728,
+    "bright_over_dim": 1.6704892966360854,
+    "small_ratio": 2.4,
+    "large_ratio": 1.697390431582469,
+    "in_clusters_ratio": 1.896551724137931,
+    "measured_in_clusters": 0.0020920502092050207,
+    "cell_total_ratio": NaN,
+    "cells_fully_measured": 0.0
+   },
+   "Watershed": {
+    "measured": 0.9964601769911504,
+    "median_ratio": 1.8,
+    "within_25pct": 0.0994671403197158,
+    "bright_over_dim": 2.172413793103448,
+    "small_ratio": 1.4444444444444444,
+    "large_ratio": 1.7391304347826089,
+    "in_clusters_ratio": 1.7636242800177226,
+    "measured_in_clusters": 0.99581589958159,
+    "cell_total_ratio": 1.8310646780772077,
+    "cells_fully_measured": 0.96875
+   },
+   "Progressive": {
+    "measured": 0.3380530973451327,
+    "median_ratio": 1.9523809523809523,
+    "within_25pct": 0.10471204188481675,
+    "bright_over_dim": 1.7566162570888466,
+    "small_ratio": 2.6923076923076925,
+    "large_ratio": 1.6666666666666667,
+    "in_clusters_ratio": 1.9292853573213393,
+    "measured_in_clusters": 0.2175732217573222,
+    "cell_total_ratio": 2.0458715596330275,
+    "cells_fully_measured": 0.078125
+   },
+   "Progressive V2": {
+    "measured": 0.9964601769911504,
+    "median_ratio": 0.8444444444444444,
+    "within_25pct": 0.4689165186500888,
+    "bright_over_dim": 1.4910581222056631,
+    "small_ratio": 0.7846153846153847,
+    "large_ratio": 0.8360655737704918,
+    "in_clusters_ratio": 0.8318258903335218,
+    "measured_in_clusters": 0.99581589958159,
+    "cell_total_ratio": 0.8132517225232457,
+    "cells_fully_measured": 0.96875
+   },
+   "Progressive hierarchical": {
+    "measured": 0.3787610619469027,
+    "median_ratio": 1.9215384615384616,
+    "within_25pct": 0.102803738317757,
+    "bright_over_dim": 1.727173913043478,
+    "small_ratio": 2.6076923076923078,
+    "large_ratio": 1.6496598639455784,
+    "in_clusters_ratio": 1.912280701754386,
+    "measured_in_clusters": 0.26569037656903766,
+    "cell_total_ratio": 1.912037037037037,
+    "cells_fully_measured": 0.109375
+   },
+   "Half-max": {
+    "measured": 0.9876106194690265,
+    "median_ratio": 0.8275862068965517,
+    "within_25pct": 0.471326164874552,
+    "bright_over_dim": 1.3300423131170662,
+    "small_ratio": 0.8,
+    "large_ratio": 0.7766439909297052,
+    "in_clusters_ratio": 0.8,
+    "measured_in_clusters": 0.9853556485355649,
+    "cell_total_ratio": 0.7892796120408061,
+    "cells_fully_measured": 0.90625
+   },
+   "Gaussian fit": {
+    "measured": 0.9964601769911504,
+    "median_ratio": 1.335134687994105,
+    "within_25pct": 0.23090586145648312,
+    "bright_over_dim": 1.0122439306214637,
+    "small_ratio": 1.2477411661523676,
+    "large_ratio": 1.3958792123143646,
+    "in_clusters_ratio": 1.3316661554954363,
+    "measured_in_clusters": 0.99581589958159,
+    "cell_total_ratio": 1.3401312691029081,
+    "cells_fully_measured": 0.96875
+   }
+  }
+ },
+ "psf 1.5 / fiji": {
+  "extra": {
+   "missed": 236,
+   "false_or_duplicate": 4,
+   "granules": 565
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.574468085106383,
+    "median_ratio": 2.4324324324324325,
+    "within_25pct": 0.047619047619047616,
+    "bright_over_dim": 2.0420420420420418,
+    "small_ratio": 3.0384615384615383,
+    "large_ratio": 2.1906941266209,
+    "in_clusters_ratio": 3.3555555555555556,
+    "measured_in_clusters": 0.4214876033057851,
+    "cell_total_ratio": NaN,
+    "cells_fully_measured": 0.0
+   },
+   "Watershed": {
+    "measured": 1.0,
+    "median_ratio": 2.377049180327869,
+    "within_25pct": 0.03951367781155015,
+    "bright_over_dim": 1.736009044657999,
+    "small_ratio": 3.4316239316239314,
+    "large_ratio": 2.167941712204007,
+    "in_clusters_ratio": 2.639463055357567,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.7974683544303798,
+    "cells_fully_measured": 0.015625
+   },
+   "Progressive": {
+    "measured": 0.9908814589665653,
+    "median_ratio": 2.369565217391304,
+    "within_25pct": 0.03987730061349693,
+    "bright_over_dim": 1.7422385773527105,
+    "small_ratio": 3.4316239316239314,
+    "large_ratio": 2.167941712204007,
+    "in_clusters_ratio": 2.6222222222222222,
+    "measured_in_clusters": 0.987603305785124,
+    "cell_total_ratio": 1.7974683544303798,
+    "cells_fully_measured": 0.015625
+   },
+   "Progressive V2": {
+    "measured": 1.0,
+    "median_ratio": 0.9555555555555556,
+    "within_25pct": 0.6504559270516718,
+    "bright_over_dim": 1.1052631578947367,
+    "small_ratio": 1.5854700854700856,
+    "large_ratio": 0.8695652173913043,
+    "in_clusters_ratio": 0.9816425120772947,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.810126582278481,
+    "cells_fully_measured": 0.015625
+   },
+   "Progressive hierarchical": {
+    "measured": 1.0,
+    "median_ratio": 2.3768115942028984,
+    "within_25pct": 0.03951367781155015,
+    "bright_over_dim": 1.736009044657999,
+    "small_ratio": 3.4316239316239314,
+    "large_ratio": 2.167941712204007,
+    "in_clusters_ratio": 2.6389799635701277,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.7974683544303798,
+    "cells_fully_measured": 0.015625
+   },
+   "Half-max": {
+    "measured": 1.0,
+    "median_ratio": 0.9710144927536232,
+    "within_25pct": 0.6139817629179332,
+    "bright_over_dim": 1.0,
+    "small_ratio": 2.2,
+    "large_ratio": 0.8364001338240215,
+    "in_clusters_ratio": 0.9652147610405324,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.8354430379746836,
+    "cells_fully_measured": 0.015625
+   },
+   "Gaussian fit": {
+    "measured": 1.0,
+    "median_ratio": 1.5535721308348749,
+    "within_25pct": 0.1337386018237082,
+    "bright_over_dim": 1.1223377550329887,
+    "small_ratio": 1.6006528485424716,
+    "large_ratio": 1.5108959070531414,
+    "in_clusters_ratio": 1.7421310191763486,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.4180238723327627,
+    "cells_fully_measured": 0.015625
+   }
+  }
+ },
+ "psf 1.5 / oracle / Gaussian fit with PSF overestimated by 30%": {
+  "measured": 0.9964601769911504,
+  "median_ratio": 0.6278146133982209,
+  "within_25pct": 0.4191829484902309,
+  "bright_over_dim": 0.7013679178207712,
+  "small_ratio": 0.0,
+  "large_ratio": 1.0752627037771545,
+  "in_clusters_ratio": 0.6527557638589037,
+  "measured_in_clusters": 0.99581589958159,
+  "cell_total_ratio": 0.8219393006921392,
+  "cells_fully_measured": 0.96875
+ },
+ "SPHERES psf 1.0 / oracle": {
+  "extra": {
+   "missed": 0,
+   "false_or_duplicate": 0,
+   "granules": 534
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.21910112359550563,
+    "median_ratio": 1.2666666666666666,
+    "within_25pct": 0.41025641025641024,
+    "bright_over_dim": 1.47923197492163,
+    "small_ratio": 1.4444444444444444,
+    "large_ratio": 1.2608695652173914,
+    "in_clusters_ratio": 0.9555555555555556,
+    "measured_in_clusters": 0.05656108597285068,
+    "cell_total_ratio": 1.2628205128205128,
+    "cells_fully_measured": 0.015625
+   },
+   "Watershed": {
+    "measured": 0.9943820224719101,
+    "median_ratio": 1.3157894736842106,
+    "within_25pct": 0.3032015065913371,
+    "bright_over_dim": 1.6831653260021042,
+    "small_ratio": 1.5555555555555556,
+    "large_ratio": 1.2452559971356965,
+    "in_clusters_ratio": 1.3076923076923077,
+    "measured_in_clusters": 0.9932126696832579,
+    "cell_total_ratio": 1.2989690721649485,
+    "cells_fully_measured": 0.953125
+   },
+   "Progressive": {
+    "measured": 0.6048689138576779,
+    "median_ratio": 1.3103448275862069,
+    "within_25pct": 0.3746130030959752,
+    "bright_over_dim": 1.5217391304347827,
+    "small_ratio": 1.8888888888888888,
+    "large_ratio": 1.2152530292230934,
+    "in_clusters_ratio": 1.2857142857142858,
+    "measured_in_clusters": 0.5226244343891403,
+    "cell_total_ratio": 1.3143191163428203,
+    "cells_fully_measured": 0.28125
+   },
+   "Progressive V2": {
+    "measured": 0.9943820224719101,
+    "median_ratio": 0.5945945945945946,
+    "within_25pct": 0.17890772128060264,
+    "bright_over_dim": 1.178743961352657,
+    "small_ratio": 0.811965811965812,
+    "large_ratio": 0.5797101449275363,
+    "in_clusters_ratio": 0.6,
+    "measured_in_clusters": 0.9932126696832579,
+    "cell_total_ratio": 0.6,
+    "cells_fully_measured": 0.953125
+   },
+   "Progressive hierarchical": {
+    "measured": 0.6629213483146067,
+    "median_ratio": 1.3103448275862069,
+    "within_25pct": 0.3757062146892655,
+    "bright_over_dim": 1.4907904834996162,
+    "small_ratio": 1.8444444444444446,
+    "large_ratio": 1.2152530292230934,
+    "in_clusters_ratio": 1.2972972972972974,
+    "measured_in_clusters": 0.5927601809954751,
+    "cell_total_ratio": 1.328420382165605,
+    "cells_fully_measured": 0.3125
+   },
+   "Half-max": {
+    "measured": 0.9925093632958801,
+    "median_ratio": 0.6230696127346163,
+    "within_25pct": 0.22264150943396227,
+    "bright_over_dim": 1.153846153846154,
+    "small_ratio": 1.0,
+    "large_ratio": 0.6032786885245902,
+    "in_clusters_ratio": 0.6198686371100164,
+    "measured_in_clusters": 0.9909502262443439,
+    "cell_total_ratio": 0.6324327264321553,
+    "cells_fully_measured": 0.9375
+   },
+   "Gaussian fit": {
+    "measured": 0.9943820224719101,
+    "median_ratio": 1.0733219195652866,
+    "within_25pct": 0.815442561205273,
+    "bright_over_dim": 0.967817670124703,
+    "small_ratio": 0.9672413584704687,
+    "large_ratio": 1.1228674924322077,
+    "in_clusters_ratio": 1.0699015363941375,
+    "measured_in_clusters": 0.9932126696832579,
+    "cell_total_ratio": 1.0797265709798571,
+    "cells_fully_measured": 0.953125
+   }
+  }
+ },
+ "SPHERES psf 1.0 / fiji": {
+  "extra": {
+   "missed": 143,
+   "false_or_duplicate": 2,
+   "granules": 534
+  },
+  "methods": {
+   "Conservative": {
+    "measured": 0.4731457800511509,
+    "median_ratio": 1.4927536231884058,
+    "within_25pct": 0.2756756756756757,
+    "bright_over_dim": 1.721200193947691,
+    "small_ratio": 2.5555555555555554,
+    "large_ratio": 1.3043478260869565,
+    "in_clusters_ratio": 1.896551724137931,
+    "measured_in_clusters": 0.3110367892976589,
+    "cell_total_ratio": 1.2628205128205128,
+    "cells_fully_measured": 0.015625
+   },
+   "Watershed": {
+    "measured": 1.0,
+    "median_ratio": 1.4927536231884058,
+    "within_25pct": 0.26854219948849106,
+    "bright_over_dim": 1.5684759243853061,
+    "small_ratio": 2.3333333333333335,
+    "large_ratio": 1.364001338240214,
+    "in_clusters_ratio": 1.5945945945945945,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.3178987341772153,
+    "cells_fully_measured": 0.0625
+   },
+   "Progressive": {
+    "measured": 0.9667519181585678,
+    "median_ratio": 1.4922784509384652,
+    "within_25pct": 0.2724867724867725,
+    "bright_over_dim": 1.6395708310601926,
+    "small_ratio": 2.3333333333333335,
+    "large_ratio": 1.3555555555555556,
+    "in_clusters_ratio": 1.6005759858218873,
+    "measured_in_clusters": 0.9565217391304348,
+    "cell_total_ratio": 1.3178987341772153,
+    "cells_fully_measured": 0.0625
+   },
+   "Progressive V2": {
+    "measured": 1.0,
+    "median_ratio": 0.6190476190476191,
+    "within_25pct": 0.20460358056265984,
+    "bright_over_dim": 1.1235334713595582,
+    "small_ratio": 1.0,
+    "large_ratio": 0.5942028985507246,
+    "in_clusters_ratio": 0.6231884057971014,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.6032919603636735,
+    "cells_fully_measured": 0.0625
+   },
+   "Progressive hierarchical": {
+    "measured": 1.0,
+    "median_ratio": 1.4927536231884058,
+    "within_25pct": 0.26854219948849106,
+    "bright_over_dim": 1.567026601786086,
+    "small_ratio": 2.3333333333333335,
+    "large_ratio": 1.364001338240214,
+    "in_clusters_ratio": 1.5945945945945945,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.3178987341772153,
+    "cells_fully_measured": 0.0625
+   },
+   "Half-max": {
+    "measured": 1.0,
+    "median_ratio": 0.6530612244897959,
+    "within_25pct": 0.2506393861892583,
+    "bright_over_dim": 1.0952380952380951,
+    "small_ratio": 1.0384615384615383,
+    "large_ratio": 0.6122448979591837,
+    "in_clusters_ratio": 0.6557377049180327,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 0.6396720809071407,
+    "cells_fully_measured": 0.0625
+   },
+   "Gaussian fit": {
+    "measured": 1.0,
+    "median_ratio": 1.1383601556632115,
+    "within_25pct": 0.649616368286445,
+    "bright_over_dim": 0.9731398388833047,
+    "small_ratio": 1.174639762714822,
+    "large_ratio": 1.14811260534939,
+    "in_clusters_ratio": 1.1684188402753244,
+    "measured_in_clusters": 1.0,
+    "cell_total_ratio": 1.0830765468878694,
+    "cells_fully_measured": 0.0625
+   }
+  }
+ }
+}
